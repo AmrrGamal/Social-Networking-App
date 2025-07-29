@@ -1,8 +1,4 @@
-# Social-Networking-App-Using-Spring-Boot-And-Angular
-
-## App Demo Video
-[![Alt text](https://img.youtube.com/vi/HMN8NCSm98s/0.jpg)](https://www.youtube.com/watch?v=HMN8NCSm98s)
-
+# Social-Networking-App-Using-Spring-Boot
 ## App Features:
 
 - Users can create new account.
@@ -31,11 +27,7 @@
 - Mockito
 - Maven
 
-### Frontend
 
-- Angular
-- Angular Material UI
-- Typescript
 
 ### Tests
 
