@@ -1,0 +1,17 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java
+*.class
+*.log
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+
+# Others
+*.jar
+*.war
+*.ear
